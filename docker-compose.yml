@@ -1,0 +1,11 @@
+services:
+  mqtt:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${MQTT_PORT:-1883}:1883"
+    environment:
+      MQTT_HOST: "0.0.0.0"
+      MQTT_PORT: "1883"
+      MQTT_PASSWD_FILE: "/app/passwd"
+      LOG_LEVEL: "${LOG_LEVEL:-INFO}"

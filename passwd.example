@@ -1,0 +1,9 @@
+# MQTT broker user file
+# Format: username:sha512_crypt_hash
+# Do NOT put plaintext passwords here — the broker expects SHA-512 crypt hashes.
+#
+# Use add_user.sh to add users:
+#   ./add_user.sh admin mysecretpassword
+#
+# Example entry (password: mysecretpassword):
+admin:$6$rounds=656000$qKSh9KYNgWv3rrOu$zOFVF9JUO.3cWigQ3RcnZkIfPpe3XiBwB9UpnCmb7cM1ZfB.2AxSMKNsoIXtWrmx/1SPjvT4dw9uNIV8Ki9It1
